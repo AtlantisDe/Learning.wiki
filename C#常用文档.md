@@ -18,6 +18,9 @@
                 Console.WriteLine("static can not read");
                 return true;
             }
+            public class DemoclassTwo: Democlass
+            {
+            }
 
             public string rootname;
         }
